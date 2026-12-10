@@ -105,3 +105,8 @@ func (a *Authorization) SetAccessToken() (
 
 	return resp, nil
 }
+
+func (a *Authorization) GetAccessToken() string {
+
+	return a.ImgurTokenResponse.AccessToken
+}
